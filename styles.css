@@ -127,3 +127,35 @@ body{background:
   text-shadow:0 0 4px rgba(255,92,115,.9),0 0 12px rgba(255,46,77,.85),0 0 30px rgba(255,46,77,.65),0 0 58px rgba(255,46,77,.4);
 }
 .logo{font-family:"Monoton", Georgia, serif; font-weight:400; letter-spacing:.05em}
+
+/* ===== Real neon sign: script tubes inside a glowing ring (like the example photo) ===== */
+.hero-inner{text-align:center; margin:0 auto}
+.hero-copy{margin-left:auto; margin-right:auto}
+.hero h1{
+  font-family:inherit; text-transform:none; display:block; padding:0; border:none; background:none;
+  box-shadow:none; animation:none; text-shadow:none; letter-spacing:0;
+}
+.sign-ring{
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  width:min(500px,88vw); aspect-ratio:1; margin:.6rem auto 1.2rem; border-radius:50%;
+  border:3px solid #dfe9ff; transform:rotate(-3deg);
+  background:radial-gradient(circle at 50% 42%, rgba(255,46,77,.20), rgba(5,6,10,.30) 62%);
+  box-shadow:
+    0 0 6px rgba(223,233,255,.9), inset 0 0 6px rgba(223,233,255,.8),
+    0 0 22px rgba(160,190,255,.65), inset 0 0 22px rgba(160,190,255,.45),
+    0 0 58px rgba(255,46,77,.45), 0 0 110px rgba(255,46,77,.30);
+}
+.sign-line{
+  font-family:"Yellowtail", cursive; font-weight:400; line-height:.92;
+  font-size:clamp(3.4rem,8vw,5.4rem); color:#ffe6ec;
+  text-shadow:
+    0 0 3px #fff, 0 0 8px #ffb3c1, 0 0 18px #ff5c7a, 0 0 34px #ff2e4d,
+    0 0 62px rgba(255,46,77,.85), 0 0 96px rgba(255,46,77,.55);
+}
+.sign-sub{
+  margin-top:.9rem; font-family:Inter,system-ui,sans-serif; font-weight:700;
+  font-size:clamp(.85rem,2vw,1.05rem); letter-spacing:.55em; text-indent:.55em; text-transform:uppercase;
+  color:#dcecff;
+  text-shadow:0 0 4px #fff, 0 0 10px rgba(170,205,255,.95), 0 0 24px rgba(120,170,255,.75), 0 0 44px rgba(120,170,255,.5);
+}
+.hero .tagline{font-size:clamp(1.6rem,3vw,2.2rem)}

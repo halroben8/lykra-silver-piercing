@@ -159,3 +159,29 @@ body{background:
   text-shadow:0 0 4px #fff, 0 0 10px rgba(170,205,255,.95), 0 0 24px rgba(120,170,255,.75), 0 0 44px rgba(120,170,255,.5);
 }
 .hero .tagline{font-size:clamp(1.6rem,3vw,2.2rem)}
+
+/* ===== No ring: just the neon lettering, with a black stroke for readability ===== */
+.sign-ring{
+  border:none; border-radius:0; aspect-ratio:auto; width:auto; background:none; box-shadow:none;
+  padding:.5rem 0; transform:rotate(-3deg);
+}
+.sign-line{
+  -webkit-text-stroke:2px rgba(0,0,0,.9); paint-order:stroke fill;
+  text-shadow:
+    2px 0 0 #000, -2px 0 0 #000, 0 2px 0 #000, 0 -2px 0 #000,
+    1.5px 1.5px 0 #000, -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000,
+    0 0 3px #fff, 0 0 8px #ffb3c1, 0 0 18px #ff5c7a, 0 0 34px #ff2e4d,
+    0 0 62px rgba(255,46,77,.85), 0 0 96px rgba(255,46,77,.55);
+}
+.sign-sub{
+  -webkit-text-stroke:1px rgba(0,0,0,.9); paint-order:stroke fill;
+  text-shadow:
+    1px 0 0 #000, -1px 0 0 #000, 0 1px 0 #000, 0 -1px 0 #000,
+    0 0 4px #fff, 0 0 10px rgba(170,205,255,.95), 0 0 24px rgba(120,170,255,.75), 0 0 44px rgba(120,170,255,.5);
+}
+.hero .tagline{
+  -webkit-text-stroke:1px rgba(0,0,0,.65); paint-order:stroke fill;
+  text-shadow:
+    1px 0 0 rgba(0,0,0,.7), -1px 0 0 rgba(0,0,0,.7), 0 1px 0 rgba(0,0,0,.7), 0 -1px 0 rgba(0,0,0,.7),
+    0 0 4px rgba(255,92,115,.9),0 0 12px rgba(255,46,77,.85),0 0 30px rgba(255,46,77,.65),0 0 58px rgba(255,46,77,.4);
+}

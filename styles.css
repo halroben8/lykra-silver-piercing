@@ -239,3 +239,24 @@ body{background:
   .hero{min-height:0; align-items:flex-start; padding-bottom:1.6rem}
   #about{padding-top:1.2rem}
 }
+
+/* ===== General tighten-up: no big empty stretches anywhere ===== */
+.hero{padding-top:2.2rem; padding-bottom:2rem}
+.section{padding-top:2rem; padding-bottom:2.4rem}
+#about{padding-top:1.4rem}
+h2{margin-bottom:.55rem}
+.lead{margin-top:.2rem}
+.grid,.gallery,.steps,.contact-grid{margin-top:1rem}
+.note{margin-top:.8rem}
+.two-col{gap:1.2rem}
+.prose p{margin:.45rem 0}
+.card{padding:1rem 1.1rem}
+.step{padding:1rem 1.1rem}
+.contact-card{padding:1.1rem 1.2rem}
+footer{padding:1.3rem clamp(1rem,4vw,3rem)}
+.form label{margin-bottom:.7rem}
+@media(max-width:760px){
+  .section{padding-top:1.5rem; padding-bottom:1.8rem}
+  #about{padding-top:1rem}
+  .hero{padding-top:1.4rem; padding-bottom:1.4rem}
+}

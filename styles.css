@@ -271,3 +271,6 @@ footer{padding:1.3rem clamp(1rem,4vw,3rem)}
 .tile.gnostril{background:url("gallery-nostril.webp") center / cover no-repeat; color:#fff}
 .tile.gdaith{background:url("gallery-daith.webp") center / cover no-repeat; color:#fff}
 .tile.globes{background:url("gallery-lobes.webp") center / cover no-repeat; color:#fff}
+
+/* ===== Sign a touch larger ===== */
+.sign-line{font-size:clamp(5.2rem,19vw,14rem)}

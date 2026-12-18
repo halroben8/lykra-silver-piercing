@@ -99,3 +99,31 @@ body{background:
 /* Centre the hero buttons */
 .hero-actions{justify-content:center}
 .hero-inner .trust{justify-content:center}
+
+/* ===== Neon sign title ===== */
+.hero h1{
+  font-family:"Monoton", Georgia, serif; font-weight:400; text-transform:uppercase;
+  letter-spacing:.04em; line-height:1.18; font-size:clamp(2rem,5.2vw,3.9rem);
+  color:#f6f8ff;
+  display:inline-block; padding:.38em .55em .3em; border-radius:20px;
+  border:2px solid rgba(238,242,255,.9);
+  background:rgba(5,6,10,.32);
+  box-shadow:
+    0 0 7px rgba(238,242,255,.85), inset 0 0 7px rgba(238,242,255,.7),
+    0 0 26px rgba(255,46,77,.65), inset 0 0 26px rgba(255,46,77,.35),
+    0 0 64px rgba(255,46,77,.35);
+  text-shadow:
+    0 0 4px #fff, 0 0 10px rgba(238,242,255,.95), 0 0 22px rgba(200,212,255,.75),
+    0 0 42px rgba(255,46,77,.8), 0 0 74px rgba(255,46,77,.55);
+  animation:neonSign 5s infinite;
+}
+@keyframes neonSign{
+  0%,100%{opacity:1} 92%{opacity:1} 93%{opacity:.72} 94%{opacity:1} 96%{opacity:.85} 97%{opacity:1}
+}
+@media (prefers-reduced-motion: reduce){ .hero h1{animation:none} }
+.hero .tagline{
+  font-family:"Sacramento", cursive; font-style:normal; text-transform:none;
+  font-size:clamp(1.9rem,3.6vw,2.7rem); line-height:1.1; color:#ff5c73;
+  text-shadow:0 0 4px rgba(255,92,115,.9),0 0 12px rgba(255,46,77,.85),0 0 30px rgba(255,46,77,.65),0 0 58px rgba(255,46,77,.4);
+}
+.logo{font-family:"Monoton", Georgia, serif; font-weight:400; letter-spacing:.05em}

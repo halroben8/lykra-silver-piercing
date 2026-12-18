@@ -274,3 +274,7 @@ footer{padding:1.3rem clamp(1rem,4vw,3rem)}
 
 /* ===== Sign a touch larger ===== */
 .sign-line{font-size:clamp(5.2rem,19vw,14rem)}
+
+/* ===== Stretch the sign a little wider horizontally ===== */
+.sign-line{display:inline-block; transform:scaleX(1.16)}
+.sign-sub{display:inline-block; transform:scaleX(1.1)}

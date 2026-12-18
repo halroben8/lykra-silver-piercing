@@ -12,7 +12,9 @@ Edit **one line** in `config.js`:
 name: "Lykra Silver Piercing",
 ```
 
-Spelling note: built as **Lykra** (from the gamer name "Lykra Silver"). It was also said once as "Lycra" — if that spelling wins, just change that one line.
+Spelling confirmed by Michael (2026-12-18): **Lykra** with a K, from the gamer name "Lykra Silver". The business name is settled as "Lykra Silver Piercing".
+
+Style: dark theme with neon accents — neon red glow (matching the brand artwork) and silver neon highlights.
 
 ## Run / publish
 

@@ -231,3 +231,11 @@ body{background:
   .hero-actions{flex-direction:column; align-items:center; gap:.7rem}
   .hero-actions .btn{width:min(420px,94%); text-align:center}
 }
+
+/* ===== Tighten the gap between the hero badges and About ===== */
+.section{padding-top:clamp(2rem,4vw,3.2rem)}
+#about{padding-top:1.6rem}
+@media(max-width:760px){
+  .hero{min-height:0; align-items:flex-start; padding-bottom:1.6rem}
+  #about{padding-top:1.2rem}
+}
